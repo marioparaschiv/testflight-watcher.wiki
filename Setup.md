@@ -1,4 +1,3 @@
-# Setting Up - Getting Headers & Account IDs
 - We will start off by setting up Fiddler Classic on our iDevice. You may begin by following the steps [here.](https://docs.telerik.com/fiddler/configure-fiddler/tasks/configureforios)
 
 - Please make sure you follow this section of the guide in order to decrypt HTTPS traffic successfully:
